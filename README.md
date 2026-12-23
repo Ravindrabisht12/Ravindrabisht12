@@ -9,9 +9,9 @@
 </a>
 </p>
 
-I'm a software engineer, from Almora, India. I build tools for AI, experimentation and accessibility, and I'm teaching a translation model Kumaoni, my mother tongue.
+I'm a software engineer from Almora, a hill town in the Indian Himalaya. I'm most curious about **machine learning and AI research**, especially for the languages most models leave out. Right now I'm teaching a translation model Kumaoni, my mother tongue.
 
-Before Wingify I spent six years at BrillMark building A/B tests and high-traffic stores, and led the teams doing it for almost three of them. I mostly work in JavaScript, TypeScript, React and Node, with Python for the language models.
+I also like building tools I wish existed: for AI agents, web experiments, security and accessibility. In my free time I make small interactive things, just to see what's possible. I mostly write JavaScript, TypeScript, React and Node, with Python for the language models.
 
 **[ravindrabisht.com](https://ravindrabisht.com/)** &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/ravindra10/) &nbsp;·&nbsp; [Hugging Face](https://huggingface.co/Ravindra10) &nbsp;·&nbsp; [YouTube](https://www.youtube.com/@PaperNotesStudio)
 
