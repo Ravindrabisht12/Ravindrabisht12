@@ -9,7 +9,7 @@
 </a>
 </p>
 
-I'm a software engineer at **Wingify**, from Almora, India. I build tools for AI, experimentation and accessibility, and I'm teaching a translation model Kumaoni, my mother tongue.
+I'm a software engineer, from Almora, India. I build tools for AI, experimentation and accessibility, and I'm teaching a translation model Kumaoni, my mother tongue.
 
 Before Wingify I spent six years at BrillMark building A/B tests and high-traffic stores, and led the teams doing it for almost three of them. I mostly work in JavaScript, TypeScript, React and Node, with Python for the language models.
 
