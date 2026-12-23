@@ -1,128 +1,87 @@
-<h1 align="center">Ravindra Bisht</h1>
-<p align="center"><b>Software Engineer · Web Experimentation · Accessibility · MCP & AI tooling</b></p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/ravindra10/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://github.com/Ravindrabisht12" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<p>
+<a href="https://ravindrabisht.com/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/hero-night-still.webp">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-dawn-still.webp">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-night.webp">
+    <img src="assets/hero-dawn.webp" width="100%" alt="Ravindra Bisht, in large letters behind the Himalaya as seen from Almora">
+  </picture>
+</a>
 </p>
 
----
+I'm a software engineer at **Wingify**, from Almora, India. I build tools for AI, experimentation and accessibility, and I'm teaching a translation model Kumaoni, my mother tongue.
 
-## About
+Before Wingify I spent six years at BrillMark building A/B tests and high-traffic stores, and led the teams doing it for almost three of them. I mostly work in JavaScript, TypeScript, React and Node, with Python for the language models.
 
-I've spent 6.5 years building A/B tests and high-traffic e-commerce sites on Shopify, WordPress and BigCommerce, and I now lead development teams across React, Shopify and WordPress projects.
+**[ravindrabisht.com](https://ravindrabisht.com/)** &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/ravindra10/) &nbsp;·&nbsp; [Hugging Face](https://huggingface.co/Ravindra10) &nbsp;·&nbsp; [YouTube](https://www.youtube.com/@PaperNotesStudio)
 
-Most of what's on this profile started as a fix for a problem I kept hitting at work:
+<br>
 
-- **Experimentation:** tools that show which A/B tests are running on a page and why one didn't fire.
-- **Accessibility:** scanners that find WCAG issues and explain how to fix them.
-- **MCP servers:** connecting AI assistants to everyday tools like Trello and WhatsApp, and watching what those tools actually do.
-- **AI design & security tools:** a design canvas your AI drives, and a scanner that ranks vulnerabilities by real risk.
-- **Fundamentals:** data structures, algorithms and system design in Java, plus a few machine learning side projects.
+## Teaching a model my mother tongue
 
-Based in Almora, India. Happy to talk about experimentation, Chrome extensions and front-end engineering.
+<a href="https://ravindrabisht.com/kumaoni/"><img src="assets/kumaoni.webp" width="100%" alt="The Kumaoni phrase “तुम का बे छा?”, read “tum kaa be chhaa?”, meaning “Where are you from?”, over the Himalaya at sunset"></a>
 
----
+Meta's NLLB-200 translates between 200 languages. Kumaoni isn't one of them, so I fine-tuned it on 900 Hindi and Kumaoni sentence pairs. On 100 human-checked test sentences, its chrF++ score rose from **14.7 to 68.3**. It's an early version: good with short everyday lines, weaker on long ones.
 
-## Featured on Product Hunt
+[How it works](https://ravindrabisht.com/kumaoni/) &nbsp;·&nbsp; [Get the model](https://huggingface.co/Ravindra10/nllb-hindi-kumaoni) &nbsp;·&nbsp; [Mera Uttarakhand](https://merauttarakhand.com/), a free archive where native speakers can record their voices
 
-[![Find me on Product Hunt](https://img.shields.io/badge/Find%20me%20on-Product%20Hunt-DA552F?style=for-the-badge&logo=producthunt&logoColor=white&labelColor=1a1a1a)](https://www.producthunt.com/products/blobby-2)
+<br>
 
-[**Blobby**](https://github.com/Ravindrabisht12/blobby) is an open-source design canvas your AI drives. Ask Claude, Cursor, Codex or any MCP app for a design and it builds real HTML and CSS on desktop, tablet and mobile artboards. Click an element, leave a comment, and your AI makes the fix.
+## Tools I wished somebody had already made
 
----
+### [Blobby](https://github.com/Ravindrabisht12/blobby): a design canvas your AI drives
 
-## Live on the Chrome Web Store
+<a href="https://useblobby.com/"><img src="assets/blobby.webp" width="100%" alt="The Blobby editor in its dark theme, with Claude Code designing a plant shop page"></a>
 
-Free, published extensions you can install today.
+Ask Claude, Cursor or Codex for a page and it builds real HTML and CSS on the canvas. Click an element, leave a comment, and your AI makes the fix. Blobby has no model of its own, so it needs no API key.
 
-[![A11y Scanner](https://img.shields.io/badge/Chrome%20Web%20Store-A11y%20Scanner-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/a11y-scanner/biebdbcmdpkmndakbacphffnfepajedl)
-&nbsp;
-[![AB Test Detector](https://img.shields.io/badge/Chrome%20Web%20Store-AB%20Test%20Detector-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/ab-test-detector/nhcncmmhinbmgdnjcffmgedmhhbmkhfg)
+[useblobby.com](https://useblobby.com/) &nbsp;·&nbsp; [Source](https://github.com/Ravindrabisht12/blobby) &nbsp;·&nbsp; [Product Hunt](https://www.producthunt.com/products/blobby-2)
 
-| Extension | What it does |
-| --- | --- |
-| [**A11y Scanner**](https://chromewebstore.google.com/detail/a11y-scanner/biebdbcmdpkmndakbacphffnfepajedl) | Scans any web page for accessibility issues and lists what to fix. Built for a hackathon at BrillMark. |
-| [**AB Test Detector**](https://chromewebstore.google.com/detail/ab-test-detector/nhcncmmhinbmgdnjcffmgedmhhbmkhfg) · [source](https://github.com/Ravindrabisht12/ab-test-detector) | Shows running and inactive experiments on any site, with experiment and variant IDs, for Optimizely, VWO, Convert, AB Tasty and Adobe Target. Built while I was at BrillMark to debug A/B tests. |
+### [iamsecure](https://github.com/Ravindrabisht12/iamsecure): a scanner that asks whether the bug can reach you
 
----
+```bash
+npx iamsecure
+```
 
-## Featured projects
+It traces your imports, then ranks each finding by its risk in your app instead of its raw score. Zero dependencies. Here are its 113 findings in OWASP Juice Shop, ranked both ways:
 
-### MCP & AI tooling
+| | Critical | High | Medium | Low |
+| :-- | --: | --: | --: | --: |
+| Raw severity | 16 | 51 | 44 | 2 |
+| **Real risk** | **16** | **40** | **44** | **13** |
 
-| Project | What it does | Tech |
-| --- | --- | --- |
-| [**blobby**](https://github.com/Ravindrabisht12/blobby) | Design canvas driven by your AI over MCP. Builds real HTML + CSS across desktop, tablet and mobile artboards, takes comment feedback, and exports clean code. No built-in model, account or API key. | JavaScript · Electron · MCP |
-| [**bridge**](https://github.com/Ravindrabisht12/bridge) | Sits between AI apps and their MCP servers. Logs every tool call, applies local policies and flags possible credential exposure. Runs on your machine with no account or API key. | TypeScript · Electron |
-| [**trello-mcp**](https://github.com/Ravindrabisht12/trello-mcp) | MCP server with about 35 tools for Trello boards, lists, cards, comments, checklists and labels. Works over stdio and HTTP. | TypeScript |
-| [**whatsapp-mcp**](https://github.com/Ravindrabisht12/whatsapp-mcp) | WhatsApp MCP server with two backends behind one tool set: a personal account, or Meta's Business Cloud API. | TypeScript |
-| [**axe-devtool-mcp**](https://github.com/Ravindrabisht12/axe-devtool-mcp) | Runs axe-core accessibility audits from Claude Code, Claude Desktop or Cursor. Scans a URL, HTML, a file or a whole site. | TypeScript · Playwright |
+### More tools
 
-### Security
+- **[AB Test Detector](https://github.com/Ravindrabisht12/ab-test-detector)** shows which experiments a page is running and which variant you're in. Works with Optimizely, VWO, Convert, AB Tasty and Adobe Target. [Add to Chrome](https://chromewebstore.google.com/detail/ab-test-detector/nhcncmmhinbmgdnjcffmgedmhhbmkhfg)
+- **A11y Scanner** finds WCAG and ARIA issues from a DevTools panel and tells you what to fix. [Add to Chrome](https://chromewebstore.google.com/detail/a11y-scanner/biebdbcmdpkmndakbacphffnfepajedl)
+- **[axe-devtool-mcp](https://github.com/Ravindrabisht12/axe-devtool-mcp)** runs accessibility audits from inside Claude Code or Cursor.
+- **[Bridge](https://github.com/Ravindrabisht12/bridge)** sits between AI apps and their MCP servers, logs every tool call and runs your rules on it. Early development.
+- **[bee](https://github.com/Ravindrabisht12/bee)** is a package manager for AI-agent skills. Pin them once and every teammate's agent works the same way.
+- **[trello-mcp](https://github.com/Ravindrabisht12/trello-mcp)** and **[whatsapp-mcp](https://github.com/Ravindrabisht12/whatsapp-mcp)** let an AI assistant use Trello and WhatsApp.
 
-| Project | What it does | Tech |
-| --- | --- | --- |
-| [**iamsecure**](https://github.com/Ravindrabisht12/iamsecure) | Finds vulnerable dependencies and insecure code, ranked by real-world risk in your app rather than raw CVSS. Zero dependencies, optional AI review. Run it with `npx iamsecure`. | JavaScript · Node.js |
+<br>
 
-### Experimentation & accessibility
+## To read and to play with
 
-| Project | What it does | Tech |
-| --- | --- | --- |
-| [**ab-test-detector**](https://github.com/Ravindrabisht12/ab-test-detector) | Source for the AB Test Detector extension above. | JavaScript · Chrome MV3 |
-| [**Accessibility-Tool-a11y**](https://github.com/Ravindrabisht12/Accessibility-Tool-a11y) | Web-based accessibility checker. | TypeScript |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://software-dev-book.vercel.app/"><img src="assets/papernotes.webp" width="100%" alt="PaperNotes home page, with the headline “System design you can see working”"></a>
+      <p><b><a href="https://software-dev-book.vercel.app/">PaperNotes</a></b><br>Two free interactive books on system design. Add a server, kill a cache, race two writes, and see what breaks.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://bawadi.ravindrabisht.com/"><img src="assets/bawadi.webp" width="100%" alt="A 3D Indian stepwell at night, its stairs lit by rows of oil lamps"></a>
+      <p><b><a href="https://bawadi.ravindrabisht.com/">Bawadi</a></b><br>An Indian stepwell, cut into a web page. Turn it, watch the water rise through the year, light its lamps after dark.</p>
+    </td>
+  </tr>
+</table>
 
-### Learning & data
+I also write [daily-concept-drill](https://github.com/Ravindrabisht12/daily-concept-drill), JavaScript drills for mentoring junior developers.
 
-| Project | What it does | Tech |
-| --- | --- | --- |
-| [**daily-concept-drill**](https://github.com/Ravindrabisht12/daily-concept-drill) | Daily JavaScript and web-fundamentals drills, topics and assignments I wrote to mentor junior developers. | Markdown |
-| [**netflix-dashboard**](https://github.com/Ravindrabisht12/netflix-dashboard) | Interactive dashboard exploring the Netflix catalogue dataset. | Python · Streamlit · Jupyter |
-| [**house-price-predictor**](https://github.com/Ravindrabisht12/house-price-predictor) | Regression model that predicts house prices from property features. | Python · Jupyter |
-| [**titanic-survival-predictor**](https://github.com/Ravindrabisht12/titanic-survival-predictor) | Classification model predicting Titanic passenger survival. | Python · Jupyter |
-| [**CS-Foundation**](https://github.com/Ravindrabisht12/CS-Foundation) | Notes on core computer science topics. | Markdown |
+<br>
 
----
+## Working on a language like mine?
 
-## Tech stack
+I'd like to hear about it. I'm also happy to talk about machine learning, AI research, or a test that won't fire. [Message me on LinkedIn](https://www.linkedin.com/in/ravindra10/).
 
-**Languages**
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Liquid](https://img.shields.io/badge/Liquid-7AB55C?style=flat-square&logo=shopify&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-
-**Web & platforms**
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=flat-square&logo=shopify&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
-![BigCommerce](https://img.shields.io/badge/BigCommerce-121118?style=flat-square&logo=bigcommerce&logoColor=white)
-![Chrome Extensions](https://img.shields.io/badge/Chrome%20Extensions-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
-
-**Testing, analytics & AI**
-
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
-![Google Analytics](https://img.shields.io/badge/GA4-E37400?style=flat-square&logo=googleanalytics&logoColor=white)
-![Google Tag Manager](https://img.shields.io/badge/GTM-246FDB?style=flat-square&logo=googletagmanager&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
----
-
-## GitHub stats
-
-<p align="center">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Ravindrabisht12&theme=tokyonight" alt="GitHub stats"/>
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Ravindrabisht12&theme=tokyonight" alt="Top languages"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Ravindrabisht12&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
-</p>
+<sub>The mountains are real elevation data, stretched 1.5 times taller and drawn by the code behind <a href="https://ravindrabisht.com/">my site</a>. Heights: <a href="https://registry.opendata.aws/terrain-tiles/">Terrain Tiles</a>, including SRTM data courtesy of the U.S. Geological Survey. Town lights: <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>.</sub>
